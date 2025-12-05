@@ -78,6 +78,8 @@ build({
     'escalade/sync',
     'esutils',
     'jsbn',
+    // pdf-lib 相关 - 暂时移除以解决构建问题
+    // 'pdf-lib',
   ],
   plugins: [wasmLoader()],
   sourcemap: false, // Disable source maps for production security

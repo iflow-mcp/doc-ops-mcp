@@ -1,5 +1,5 @@
 {
-  "name": "doc-ops-mcp",
+  "name": "@iflow-mcp/doc-ops-mcp",
   "author": "Tele-AI",
   "version": "0.3.8",
   "description": "MCP Document Converter Server — A Model Context Protocol server for seamless document format conversion and processing",
@@ -23,7 +23,6 @@
     "prepublishOnly": "npm run build"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.0.4",
     "@types/fontkit": "^2.0.8",
     "@types/marked": "^5.0.2",
     "cheerio": "^1.0.0-rc.12",
@@ -37,7 +36,7 @@
   },
   "devDependencies": {
     "@jest/globals": "^29.7.0",
-    "@modelcontextprotocol/sdk": "^1.0.4",
+    "@modelcontextprotocol/sdk": "^1.24.3",
     "@types/babel__generator": "^7.27.0",
     "@types/babel__template": "^7.4.4",
     "@types/babel__traverse": "^7.20.7",
@@ -67,7 +66,7 @@
     "README.md"
   ],
   "bin": {
-    "udp": "dist/index.cjs"
+    "doc-ops-mcp": "dist/index.cjs"
   },
   "keywords": [
     "document-processing",
